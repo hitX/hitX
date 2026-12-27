@@ -2,7 +2,7 @@
 
 **`Code Bugger`**
 
-I’m a high school STEM student with a deep passion for AI and technology. I enjoy turning ideas into real systems through coding, experimentation, and problem-solving, with projects spanning machine learning, computer vision, reverse-engineering and hardware integration.
+Driven by a passion for artificial intelligence and engineering. Building practical solutions through programming and experimentation, with interests in machine learning, computer vision, and  embedded systems . Aspiring to pursue a career in AI engineering.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/MohamedEltahawy/" target="_blank">
