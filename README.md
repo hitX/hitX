@@ -2,7 +2,7 @@
 
 **`Code Bugger`**
 
-Driven by a passion for artificial intelligence and engineering. Building practical solutions through programming and experimentation, with interests in computer vision, and  embedded systems . Aspiring to pursue a career in AI engineering.
+Driven by a passion for AI and engineering. Building practical solutions through programming and experimentation, with interests in computer vision, and  embedded systems . Aspiring to pursue a career in AI engineering.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/MohamedEltahawy/" target="_blank">
